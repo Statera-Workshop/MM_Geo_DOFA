@@ -1,0 +1,17 @@
+{
+ "name": "pub_dofa",
+ "group": "PUB_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "stable, probe above random-init",
+ "metric": "linear-probe top-1 (Crop36, 36 classes, 224 px)",
+ "value": 0.8533,
+ "chance": 0.4445,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.014,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-22 15:49",
+ "notes": "DOFA (Xiong et al. 2024) ViT-B/16 via torchgeo, RGB wavelengths 0.665 / 0.56 / 0.49 um; embedding (2, 768); seed 777"
+}
